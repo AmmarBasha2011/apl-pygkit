@@ -1,0 +1,20 @@
+{
+  "name": "pygkit",
+  "package": "pygkit",
+  "version": "1.0.0",
+  "title": "مكتبة pygkit — مكتبة pygkit للغة APL للغة APL",
+  "description": "مكتبة pygkit للغة APL. كلمات عربية للغة APL تلف حزمة pygkit.",
+  "entry": "pygkit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pygkit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pygkit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pygkit"
+}
