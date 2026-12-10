@@ -3,7 +3,7 @@
  "package": "pygkit",
  "version": "1.0.0",
  "title": "مكتبة pygkit للغة APL",
- "description": "مكتبة pygkit للغة APL. كلمات عربية للغة APL تلف حزمة pygkit.",
+ "description": "أدوات تشغيل لألعاب pygame بأسماء عربية: الواجهات والصوت والحركة.",
  "entry": "pygkit_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
